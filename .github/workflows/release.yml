@@ -15,7 +15,7 @@ jobs:
     permissions: {}
     services:
       postgres:
-        image: pgvector/pgvector:pg17@sha256:3226977dafcdf8f8a8079c8e31763dab1d7e52a8c7e008fc04bc33234fce45bb
+        image: pgvector/pgvector:pg17@sha256:daa6fb8da6420762abb3c120329cc5718851dc0eedff0e7cfbdbf88f0d3dd5a2
         env:
           POSTGRES_USER: inkwell
           POSTGRES_PASSWORD: inkwell
